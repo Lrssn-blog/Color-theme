@@ -1,0 +1,44 @@
+\documentclass[10pt,a5paper]{article}
+\usepackage[margin=13mm]{geometry}
+\usepackage[hearth]{../lrssntheme}
+\usepackage{tikz}
+\input{../components/folio.tex}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+
+\begin{document}
+\LrssnMasthead{LISTENING CLUB}{CAT. LC--007}
+\LrssnHeadline{Night ferry}{A six-track mixtape for the last crossing.}
+
+% The sleeve artwork is clipped so that the record runs off the right edge.
+\begin{tikzpicture}[x=.0099\linewidth,y=1mm]
+  \clip (0,0) rectangle (100,48);
+  \fill[LrssnSecondarySoft] (0,0) rectangle (100,48);
+  \fill[LrssnText] (83,24) circle[radius=39mm];
+  \foreach \r in {17,19,...,39}
+    \draw[LrssnMuted,line width=.3pt] (83,24) circle[radius=\r mm];
+  \fill[LrssnPrimary] (83,24) circle[radius=15mm];
+  \fill[LrssnOnPrimary] (83,24) circle[radius=1.6mm];
+  \node[anchor=west,text=LrssnSecondaryText,font=\ttfamily\small]
+    at (4,38) {LC--007};
+  \node[anchor=west,text=LrssnText,font=\displayfont\Huge\bfseries]
+    at (4,20) {33\,⅓};
+  \node[anchor=west,text=LrssnMuted,font=\sffamily\small]
+    at (4,8) {revolutions per minute};
+\end{tikzpicture}\par\medskip
+
+\LrssnBand{A}{Leaving port}
+\LrssnEntry{03:18}{Ticket in My Coat}
+\LrssnEntry{04:06}{Orange on the Water}
+\LrssnEntry{02:54}{Slipway Waltz}
+
+\medskip
+\LrssnBand{B}{Open water}
+\LrssnEntry{04:22}{Medium Wave}
+\LrssnEntry{03:47}{Wake After Midnight}
+\LrssnEntry{05:10}{Lights on the Other Side}
+
+\vfill
+{\small\itshape Listen for the bell at the end of side A. Its last note
+becomes the first note of side B.\par}
+\end{document}

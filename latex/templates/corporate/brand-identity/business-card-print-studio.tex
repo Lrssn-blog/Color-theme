@@ -1,0 +1,30 @@
+\documentclass{article}
+\usepackage[hearth]{../../../lrssntheme}
+\newif\ifCardSheet
+\CardSheetfalse % Change to \CardSheettrue for ten copies on A4.
+\input{../../../components/business-cards.tex}
+
+% Studio calling card: the side panel depicts folded sheets seen edge-on.
+\newcommand{\CardStudio}{Lrssn}
+\newcommand{\CardPractice}{Editions and print}
+\newcommand{\CardLocation}{Gothenburg, Sweden}
+\newcommand{\CardEmail}{studio@example.org}
+\newcommand{\CardWeb}{example.org/studio}
+
+\begin{document}
+\LrssnPrintCards{%
+  \fill[LrssnBackground] (0,0) rectangle (85,55);
+  \begin{scope}
+    \clip (60,0) rectangle (85,55);
+    \fill[LrssnSecondarySoft] (60,0) rectangle (85,55);
+    \foreach \level in {-12,-7,...,63}
+      \draw[LrssnSecondary,line width=1pt] (59,\level+9)--(71,\level)--(86,\level+11);
+    \draw[LrssnPrimary,line width=2pt] (59,32)--(71,23)--(86,34);
+  \end{scope}
+  \node[text=LrssnText,font=\displayfont\bfseries\Huge] at (5,40) {\CardStudio};
+  \node[text=LrssnPrimaryText,font=\sffamily\bfseries] at (5,29) {\CardPractice};
+  \node[text=LrssnMuted,font=\sffamily\small] at (5,23) {\CardLocation};
+  \node[text=LrssnText,font=\ttfamily\small] at (5,12) {\CardEmail};
+  \node[text=LrssnText,font=\ttfamily\small] at (5,7) {\CardWeb};
+}
+\end{document}

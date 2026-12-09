@@ -1,0 +1,40 @@
+% Load lrssntheme and set \ifCardSheet before including this component.
+\RequirePackage{geometry}
+\RequirePackage{tikz}
+\ifCardSheet
+  \geometry{a4paper,margin=0pt}
+\else
+  \geometry{paperwidth=85mm,paperheight=55mm,margin=0pt}
+\fi
+\pagestyle{empty}
+
+% Card artwork uses millimetres from the bottom left of the trimmed card.
+% The shipout foreground has its origin at the top left of the paper.
+\newcommand{\LrssnPrintCards}[1]{%
+  \pagecolor{white}%
+  \AddToHookNext{shipout/foreground}{%
+    \put(0,0){\begin{tikzpicture}[overlay,x=1mm,y=1mm,
+        every node/.style={inner sep=0pt,outer sep=0pt,anchor=west}]
+      \ifCardSheet
+        \foreach \column in {0,1}
+          \foreach \row in {0,...,4}{
+            \begin{scope}[shift={({20+85*\column},{-66-55*\row})}]
+              \clip (0,0) rectangle (85,55);
+              #1
+            \end{scope}
+          }
+        % Shared cut lines are marked only in the white margins.
+        \foreach \x in {20,105,190}
+          \draw[black,thin] (\x,-10)--(\x,-7) (\x,-287)--(\x,-290);
+        \foreach \y in {-11,-66,...,-286}
+          \draw[black,thin] (16,\y)--(19,\y) (191,\y)--(194,\y);
+      \else
+        \begin{scope}[yshift=-55mm]
+          \clip (0,0) rectangle (85,55);
+          #1
+        \end{scope}
+      \fi
+    \end{tikzpicture}}%
+  }%
+  \null\clearpage
+}

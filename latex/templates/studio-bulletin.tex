@@ -1,0 +1,46 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=23mm]{geometry}
+\usepackage[hearth]{../lrssntheme}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,urlcolor=LrssnSecondaryText}
+\input{../components/folio.tex}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+
+\begin{document}
+\LrssnMasthead{Lrssn / STUDIO BULLETIN}{AUTUMN 2026}
+\vspace{6mm}
+\LrssnHeadline{An evening at the press}{Open studio \enspace / \enspace Thursday 22 October}
+The first pull always tells us something the screen misses. Join us
+at the proofing table to see how a two-colour print comes together,
+from the first ink roll to the finished sheet.
+
+\bigskip
+% The coloured panel fits the text width, including its padding.
+\begingroup
+\setlength{\fboxsep}{10pt}
+\noindent\colorbox{LrssnSecondarySoft}{%
+  \begin{minipage}{\dimexpr\linewidth-2\fboxsep\relax}
+    {\sffamily\bfseries\color{LrssnSecondaryText}PLACE AND TIME\par}
+    \smallskip
+    {\large\bfseries North Quay Print Room\par}
+    14 Harbour Street, Gothenburg\par
+    Thursday 22 October, 18:00--20:00
+  \end{minipage}}\par
+\endgroup
+
+\bigskip
+\section*{On the programme}
+\LrssnEntry{18:00}{Doors open. Browse working proofs and meet the print team.}
+\LrssnEntry{18:30}{At the press. Watch the second colour land and pull a sheet to take home.}
+\LrssnEntry{19:15}{At the drying rack. Compare impressions over coffee.}
+
+\section*{Reserve a place}
+The table seats twelve. Email
+\href{mailto:studio@example.org}{studio@example.org} by 19 October
+with your name and the number of people coming.
+
+\vfill
+{\color{LrssnPrimary}\hrule height 1pt}\smallskip
+{\small\sffamily\color{LrssnMuted}Lrssn\hfill Studio bulletin / October\par}
+\end{document}

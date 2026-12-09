@@ -1,0 +1,311 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=24mm]{geometry}
+\usepackage[hearth]{../lrssntheme}
+\input{../components/corporate.tex}
+\usepackage[bookmarksnumbered=false,hidelinks]{hyperref}
+\begin{document}
+\raggedright
+\LrssnMasthead{Lrssn / Handover guide}{Operator handover}
+\LrssnHeadline{Brand identity}{Editing guide}
+\texttt{latex/templates/corporate/brand-identity}
+\input{corporate-editing.inc.tex}
+Use the PDF bookmarks to open a walkthrough by template name.
+
+\clearpage
+\pdfbookmark[1]{Brand guidelines / Partner edition}{brand-guidelines-partner-edition}
+\LrssnMasthead{Operator handover}{Template walkthrough}
+\LrssnSection{Brand guidelines / Partner edition}
+{\small\ttfamily brand-guidelines-partner-edition.tex\par}
+
+Prepare this edition for a publisher placing your mark beside its own. Identify the approved master and compact assets by file name and revision. Give a minimum size with its unit and say which version it applies to.
+
+\LrssnSection{Where to make the changes}
+\textbf{Asset inventory.} Edit the values beside these labels: Master mark, Small format.
+
+\textbf{Proof record.} Edit the values beside these labels: Placement, Clear space.
+
+\textbf{Return for approval.} Specify which proof files to send, their intended scale and who reviews them.
+
+\LrssnSection{Worked edit}
+Find this exact text in the Asset inventory section:
+{\small
+\begin{verbatim}
+Small format
+\end{verbatim}
+}
+Replace it with:
+{\small
+\begin{verbatim}
+Single-colour mark
+\end{verbatim}
+}
+\LrssnSection{Check the finished edition}
+If you rename the compact variant, also give its approved size and background in that row. Request a full-page proof so the reviewer can measure the space around the mark in context.
+
+\clearpage
+\pdfbookmark[1]{Brand guidelines / Visual identity manual}{brand-guidelines-visual-identity-manual}
+\LrssnMasthead{Operator handover}{Template walkthrough}
+\LrssnSection{Brand guidelines / Visual identity manual}
+{\small\ttfamily brand-guidelines-visual-identity-manual.tex\par}
+
+Give designers rules they can apply across documents. Assign one purpose to each colour pair, then name the typeface and weight for each level. Edit the descriptions to match the actual publication system.
+
+\LrssnSection{Where to make the changes}
+\textbf{Colour in use.} Edit the values beside these labels: Orange, Body text.
+
+\textbf{Type hierarchy.} Edit the values beside these labels: Titles, Navigation.
+
+\textbf{Before release.} Name the proof, final size and theme combinations the reviewer should inspect.
+
+\LrssnSection{Worked edit}
+Find this exact text in the Type hierarchy section:
+{\small
+\begin{verbatim}
+Navigation
+\end{verbatim}
+}
+Replace it with:
+{\small
+\begin{verbatim}
+Captions and labels
+\end{verbatim}
+}
+\LrssnSection{Check the finished edition}
+Test a title, label and linked phrase in both palettes. If a colour changes, check the text against the background on which the rule says to use it.
+
+\clearpage
+\pdfbookmark[1]{Business card / Personal editorial}{business-card-editorial}
+\LrssnMasthead{Operator handover}{Template walkthrough}
+\LrssnSection{Business card / Personal editorial}
+{\small\ttfamily business-card-editorial.tex\par}
+
+Edit the values of CardName, CardRole, CardStudio, CardEmail and CardWeb above the document body. The name feeds the large display line. The role sits below it, while the two contact lines sit below the rule.
+
+\LrssnSection{Where to make the changes}
+\texttt{\string\CardStudio} currently contains \texttt{Lrssn}.\par
+\texttt{\string\CardName} currently contains \texttt{Alma Lind}.\par
+\texttt{\string\CardRole} currently contains \texttt{Editorial designer}.\par
+\texttt{\string\CardEmail} currently contains \texttt{alma@example.org}.\par
+\texttt{\string\CardWeb} currently contains \texttt{example.org/alma}.\par
+Edit the second brace group of each declaration before the document begins.
+\LrssnSection{Worked edit}
+Find this exact text in the source:
+{\small
+\begin{verbatim}
+Alma Lind
+\end{verbatim}
+}
+Replace it with:
+{\small
+\begin{verbatim}
+Robin Vik
+\end{verbatim}
+}
+\LrssnSection{Check the finished edition}
+Compile a single 85 by 55 mm card first. A long name can extend past the edge without a LaTeX warning. Change the name node's font size if necessary, then switch from \texttt{\string\CardSheetfalse} to \texttt{\string\CardSheettrue} and print the A4 sheet at 100 percent.
+
+\clearpage
+\pdfbookmark[1]{Business card / Print studio}{business-card-print-studio}
+\LrssnMasthead{Operator handover}{Template walkthrough}
+\LrssnSection{Business card / Print studio}
+{\small\ttfamily business-card-print-studio.tex\par}
+
+Use this card for a practice with a shared mailbox. Set CardStudio for the wordmark, CardPractice for the speciality and CardLocation for the place. Set CardEmail and CardWeb to the studio addresses.
+
+\LrssnSection{Where to make the changes}
+\texttt{\string\CardStudio} currently contains \texttt{Lrssn}.\par
+\texttt{\string\CardPractice} currently contains \texttt{Editions and print}.\par
+\texttt{\string\CardLocation} currently contains \texttt{Gothenburg, Sweden}.\par
+\texttt{\string\CardEmail} currently contains \texttt{studio@example.org}.\par
+\texttt{\string\CardWeb} currently contains \texttt{example.org/studio}.\par
+Edit the second brace group of each declaration before the document begins.
+\LrssnSection{Worked edit}
+Find this exact text in the source:
+{\small
+\begin{verbatim}
+Editions and print
+\end{verbatim}
+}
+Replace it with:
+{\small
+\begin{verbatim}
+Bindery and letterpress
+\end{verbatim}
+}
+\LrssnSection{Check the finished edition}
+The folded-sheet artwork starts at x=60 mm. Check that the practice line and web address fit to its left. Switch \texttt{\string\CardSheetfalse} to \texttt{\string\CardSheettrue} for ten copies and inspect the cut marks in the white margins.
+
+\clearpage
+\pdfbookmark[1]{Co-branding guide / Joint event}{co-branding-guide-joint-event}
+\LrssnMasthead{Operator handover}{Template walkthrough}
+\LrssnSection{Co-branding guide / Joint event}
+{\small\ttfamily co-branding-guide-joint-event.tex\par}
+
+Set the invitation title and identify each organiser's responsibility. In the credit rows record the exact public names and which group supplies each asset. Write down who can approve the first proof and final files.
+
+\LrssnSection{Where to make the changes}
+\textbf{Credit order.} Edit the values beside these labels: Lead host, Studio partner.
+
+\textbf{Approval route.} Edit the values beside these labels: First proof, Release.
+
+\LrssnSection{Worked edit}
+Find this exact text in the Credit order section:
+{\small
+\begin{verbatim}
+Lead host
+\end{verbatim}
+}
+Replace it with:
+{\small
+\begin{verbatim}
+Venue host
+\end{verbatim}
+}
+\LrssnSection{Check the finished edition}
+Compare the credit order with the agreement. If a partner becomes the venue host, also update its role in the registration copy and check that both parties approved the same file.
+
+\clearpage
+\pdfbookmark[1]{Co-branding guide / Sponsorship credit}{co-branding-guide-sponsorship-credit}
+\LrssnMasthead{Operator handover}{Template walkthrough}
+\LrssnSection{Co-branding guide / Sponsorship credit}
+{\small\ttfamily co-branding-guide-sponsorship-credit.tex\par}
+
+Use the credit schedule to specify the sponsor's approved name, artwork and credit line. Enter smaller acknowledgements in their agreed order. In the delivery list, name the person supplying each file and its permitted channels.
+
+\LrssnSection{Where to make the changes}
+\textbf{Credit schedule.} Edit the values beside these labels: Principal sponsor, Supporters.
+
+\textbf{Delivery checklist.} Edit the values beside these labels: Assets, Sign-off.
+
+\LrssnSection{Worked edit}
+Find this exact text in the Credit schedule section:
+{\small
+\begin{verbatim}
+Principal sponsor
+\end{verbatim}
+}
+Replace it with:
+{\small
+\begin{verbatim}
+Print sponsor
+\end{verbatim}
+}
+\LrssnSection{Check the finished edition}
+Compare the final programme panel with the approved credit list. A sponsor name can be correct while the wrong version of its logo is still in the artwork.
+
+\clearpage
+\pdfbookmark[1]{One-page brand reference / Digital desk card}{one-page-brand-reference-digital-desk-card}
+\LrssnMasthead{Operator handover}{Template walkthrough}
+\LrssnSection{One-page brand reference / Digital desk card}
+{\small\ttfamily one-page-brand-reference-digital-desk-card.tex\par}
+
+Give interface designers a short list of foreground and background pairs. Name the component that uses each pair. In Export, replace the dimension prompt with the actual pixel size and crop for the channel.
+
+\LrssnSection{Where to make the changes}
+\textbf{Role pairs.} Edit the values beside these labels: Page, Panel, Action.
+
+\textbf{Export.} Edit the values beside these labels: Dimensions, Acceptance.
+
+\LrssnSection{Worked edit}
+Find this exact text in the Role pairs section:
+{\small
+\begin{verbatim}
+Action
+\end{verbatim}
+}
+Replace it with:
+{\small
+\begin{verbatim}
+Primary action
+\end{verbatim}
+}
+\LrssnSection{Check the finished edition}
+Check the result at the specified dimensions in both palettes. For a meaningful picture, supply its text alternative with the export.
+
+\clearpage
+\pdfbookmark[1]{One-page brand reference / Print desk card}{one-page-brand-reference-print-desk-card}
+\LrssnMasthead{Operator handover}{Template walkthrough}
+\LrssnSection{One-page brand reference / Print desk card}
+{\small\ttfamily one-page-brand-reference-print-desk-card.tex\par}
+
+Give the person at the press a physical reference for colour, paper and small type. Fill in the grade, weight, finish and signed proof. Keep the final rules for handwriting or replace the rule command with a fixed identifier.
+
+\LrssnSection{Where to make the changes}
+\textbf{At the press.} Edit the values beside these labels: Stock, Colour, Typography.
+
+\textbf{Release mark.} Edit the values beside these labels: Proof reference, Checked by.
+
+\LrssnSection{Worked edit}
+Find this exact text in the Release mark section:
+{\small
+\begin{verbatim}
+Proof reference
+\end{verbatim}
+}
+Replace it with:
+{\small
+\begin{verbatim}
+Signed proof ID
+\end{verbatim}
+}
+\LrssnSection{Check the finished edition}
+Print at final size and write a realistic job reference into the blank. Confirm the physical proof named on the card can be located at the press.
+
+\clearpage
+\pdfbookmark[1]{Tone-of-voice guide / Editorial examples}{tone-of-voice-guide-editorial-examples}
+\LrssnMasthead{Operator handover}{Template walkthrough}
+\LrssnSection{Tone-of-voice guide / Editorial examples}
+{\small\ttfamily tone-of-voice-guide-editorial-examples.tex\par}
+
+Choose a recurring reader task. In each Before and after row, put the original wording and its revision in the value argument, preserving the same facts. Explain the editorial decision in the Editing pass section.
+
+\LrssnSection{Where to make the changes}
+\textbf{Before and after.} Edit the values beside these labels: Booking, Directions.
+
+\textbf{Editing pass.} Edit the values beside these labels: Lead, Detail.
+
+\LrssnSection{Worked edit}
+Find this exact text in the Before and after section:
+{\small
+\begin{verbatim}
+Book a place by Friday.
+\end{verbatim}
+}
+Replace it with:
+{\small
+\begin{verbatim}
+Reserve a seat by 12 June.
+\end{verbatim}
+}
+\LrssnSection{Check the finished edition}
+Read the revised copy without the original. Can a reader identify what to do and when? Verify the date against the booking process before using it as a model.
+
+\clearpage
+\pdfbookmark[1]{Tone-of-voice guide / Support replies}{tone-of-voice-guide-support-replies}
+\LrssnMasthead{Operator handover}{Template walkthrough}
+\LrssnSection{Tone-of-voice guide / Support replies}
+{\small\ttfamily tone-of-voice-guide-support-replies.tex\par}
+
+Build each reply from the customer's situation. For a delay, give the corrected date first and a practical action second. For a correction, supply the accurate detail and explain how the booking is affected.
+
+\LrssnSection{Where to make the changes}
+\textbf{Delayed order.} Edit the values beside these labels: Opening, Action.
+
+\textbf{Corrected information.} Edit the values beside these labels: Opening, Close.
+
+\LrssnSection{Worked edit}
+Find this exact text in the Delayed order section:
+{\small
+\begin{verbatim}
+Thursday, two days later
+\end{verbatim}
+}
+Replace it with:
+{\small
+\begin{verbatim}
+Friday, three days later
+\end{verbatim}
+}
+\LrssnSection{Check the finished edition}
+Check the stated delay against the original promise, then verify the collection or rebooking route with the person who will handle replies.
+\end{document}

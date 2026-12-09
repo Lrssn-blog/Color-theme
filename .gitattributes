@@ -8,6 +8,7 @@ lua/lrssn/palettes.lua linguist-generated
 lua/lualine/themes/*.lua linguist-generated
 omarchy/** linguist-generated
 preview/index.html linguist-generated
+t3code/*.json linguist-generated
 terminal/** linguist-generated
 vscode/themes/*.json linguist-generated
 website/*.scss linguist-generated

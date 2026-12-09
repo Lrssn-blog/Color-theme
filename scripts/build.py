@@ -50,6 +50,7 @@ PER_THEME = {
 COMBINED = {
     'lrssntheme.sty': 'latex/lrssntheme.sty',
     'homarr.css': 'homarr/lrssn.css',
+    't3code.json': 't3code/lrssn.json',
     'preview.html': 'preview/index.html',
     'art-hearth.html': 'art/hearth.html',
     'art-shore.html': 'art/shore.html',

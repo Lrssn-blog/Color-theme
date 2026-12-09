@@ -1,0 +1,308 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=24mm]{geometry}
+\usepackage[hearth]{../lrssntheme}
+\input{../components/corporate.tex}
+\usepackage[bookmarksnumbered=false,hidelinks]{hyperref}
+\begin{document}
+\raggedright
+\LrssnMasthead{Lrssn / Handover guide}{Operator handover}
+\LrssnHeadline{CVs, papers and studio templates}{Editing guide}
+\LrssnSection{Make a working copy}
+From the repository root, open \texttt{latex/templates}.
+Duplicate your chosen source in that directory as \texttt{my-edition.tex}.
+Change the option on the line loading \texttt{../lrssntheme} to \texttt{shore} for a light edition or \texttt{hearth} for a dark one.
+Keep any additional package options on that line.
+Run \texttt{latexmk -lualatex my-edition.tex} in the same directory and open \texttt{my-edition.pdf}.
+
+Use the PDF bookmarks to open a walkthrough by template name.
+
+\clearpage
+\pdfbookmark[1]{Chronological CV}{cv-chronological}
+\LrssnMasthead{Operator handover}{Template walkthrough}
+\LrssnSection{Chronological CV}
+{\small\ttfamily cv-chronological.tex\par}
+
+Use this CV when dates and progression are the most useful reading order. Edit the headline, short profile and contact links before replacing the roles from most recent to earliest.
+
+\LrssnSection{Where to make the changes}
+\textbf{Identity.} The two \texttt{\string\LrssnHeadline} arguments set the name and professional description. Change both the target and visible label in each \texttt{\string\href}. Keep mailto: on the email target.
+
+\textbf{History.} Each \texttt{\string\cvrole} takes period, role and organisation. Its accomplishment paragraph follows outside the command. Copy the complete command and paragraph to insert an appointment. Education reuses the same structure.
+
+\LrssnSection{Worked edit}
+Find this exact text in the source:
+{\small
+\begin{verbatim}
+\cvrole{2019--2022}{Service designer}
+\end{verbatim}
+}
+Replace it with:
+{\small
+\begin{verbatim}
+\cvrole{2020--2024}{Production editor}
+\end{verbatim}
+}
+\LrssnSection{Check the finished edition}
+The example changes the first two arguments of a role. Update its third argument and accomplishment too. Check the timeline and test both contact links.
+
+\clearpage
+\pdfbookmark[1]{Portfolio CV}{cv-portfolio}
+\LrssnMasthead{Operator handover}{Template walkthrough}
+\LrssnSection{Portfolio CV}
+{\small\ttfamily cv-portfolio.tex\par}
+
+Choose this edition when the reader will judge your work by selected projects. Provide a useful portfolio URL, then order commissions by relevance to the role.
+
+\LrssnSection{Where to make the changes}
+\textbf{Projects.} Each project has four arguments. The year and discipline form the narrow caption. The title and case note appear in the wider column. Keep all four together when copying or moving a project.
+
+\textbf{Practice.} Edit the Experience, Education and Tools rows below the commissions. Use a short description of your contribution and the outcome in each project note.
+
+\LrssnSection{Worked edit}
+Find this exact text in the source:
+{\small
+\begin{verbatim}
+\project{2025}{Book design}{The Borrowed Garden}
+\end{verbatim}
+}
+Replace it with:
+{\small
+\begin{verbatim}
+\project{2026}{Illustration}{Quayside Atlas}
+\end{verbatim}
+}
+\LrssnSection{Check the finished edition}
+The example replaces the first three arguments; rewrite the fourth for the new project. Project rows stay together, so check pagination after adding a long case note.
+
+\clearpage
+\pdfbookmark[1]{Field sheet}{field-sheet}
+\LrssnMasthead{Operator handover}{Template walkthrough}
+\LrssnSection{Field sheet}
+{\small\ttfamily field-sheet.tex\par}
+
+Use this A5 field sheet when part of the record will be completed by hand. Keep prompts short so the observation and drawing areas remain usable outdoors.
+
+\LrssnSection{Where to make the changes}
+\textbf{Visit fields.} Set the series and sheet number in \texttt{\string\LrssnMasthead}. Change the site value and leave \texttt{\string\hrulefill} where the observer should write. \texttt{\string\LrssnBand} supplies the numbered section and its title.
+
+\textbf{Sketch area.} The second tikzpicture draws the frame and the dots. The nested x and y loops set their positions. To change the spacing, adjust the step in each sequence and keep the last point inside the frame.
+
+\LrssnSection{Worked edit}
+Find this exact text in the source:
+{\small
+\begin{verbatim}
+\LrssnEntry{Site}{North hide, outer channel}
+\end{verbatim}
+}
+Replace it with:
+{\small
+\begin{verbatim}
+\LrssnEntry{Site}{East hide, upper estuary}
+\end{verbatim}
+}
+\LrssnSection{Check the finished edition}
+Print at actual size, write a date and species name, and check pencil marks against the grid. A fixed site should still leave space for the visit and tide.
+
+\clearpage
+\pdfbookmark[1]{Listening sleeve}{listening-sleeve}
+\LrssnMasthead{Operator handover}{Template walkthrough}
+\LrssnSection{Listening sleeve}
+{\small\ttfamily listening-sleeve.tex\par}
+
+Prepare the final running order for each side first. Then set the title, subtitle, catalogue reference and liner note to describe that programme.
+
+\LrssnSection{Where to make the changes}
+\textbf{Artwork.} The catalogue number appears in the masthead and inside the TikZ artwork. The rotation speed is a separate text node. The concentric groove loop changes the drawing, independently of the track list.
+
+\textbf{Track list.} The first argument of each \texttt{\string\LrssnBand} is the side letter. Each \texttt{\string\LrssnEntry} below it takes a duration and track name. Move entire entries when resequencing. Change the six-track subtitle if the count changes.
+
+\LrssnSection{Worked edit}
+Find this exact text in the source:
+{\small
+\begin{verbatim}
+\LrssnEntry{03:18}{Ticket in My Coat}
+\end{verbatim}
+}
+Replace it with:
+{\small
+\begin{verbatim}
+\LrssnEntry{02:41}{Morning Crossing}
+\end{verbatim}
+}
+\LrssnSection{Check the finished edition}
+Compare durations with the recordings. Verify side order and rewrite the liner note if the last track on side A or first track on side B changes.
+
+\clearpage
+\pdfbookmark[1]{Presentation}{presentation}
+\LrssnMasthead{Operator handover}{Template walkthrough}
+\LrssnSection{Presentation}
+{\small\ttfamily presentation.tex\par}
+
+This Beamer deck has distinct layouts for an outline, a core message, a process and results. Write the takeaway first, then decide which frames support it.
+
+\LrssnSection{Where to make the changes}
+\textbf{Title and format.} Set title, subtitle, author, institute and date before the document begins. The class option aspectratio=169 selects widescreen; use aspectratio=43 for a 4:3 projector. Keep nolistings when changing the theme option.
+
+\textbf{Frame contents.} Change the text inside each item or block. In the process diagram, visible labels are separate from node identifiers a through d, which connect the arrows. Duplicate a complete frame environment to add a slide.
+
+\LrssnSection{Worked edit}
+Find this exact text in the source:
+{\small
+\begin{verbatim}
+\begin{frame}{Overview}
+\end{verbatim}
+}
+Replace it with:
+{\small
+\begin{verbatim}
+\begin{frame}{Research question}
+\end{verbatim}
+}
+\LrssnSection{Check the finished edition}
+Replace the overview bullets when renaming the frame. Review the process diagram at presentation size. If it extends beyond the slide, reduce node widths or spacing, or split the sequence across frames.
+
+\clearpage
+\pdfbookmark[1]{Scientific paper}{scientific-paper}
+\LrssnMasthead{Operator handover}{Template walkthrough}
+\LrssnSection{Scientific paper}
+{\small\ttfamily scientific-paper.tex\par}
+
+Use the full article when the argument needs an abstract, methods, results and references. Set the research question first, then replace the sample data and discussion together.
+
+\LrssnSection{Where to make the changes}
+\textbf{Identity and headers.} Edit title, author, department, email and date in the preamble. Also edit pdftitle, pdfauthor and the left running head. Replace the keywords line below the abstract.
+
+\textbf{Evidence and references.} Each results row contains condition, mean, SD and sample size in that order. Edit the caption and units to describe your data. A label identifies the table to \texttt{\string\cref}; keep both keys in sync. Add bibliography entries with distinct \texttt{\string\bibitem} keys.
+
+\LrssnSection{Worked edit}
+Find this exact text in the source:
+{\small
+\begin{verbatim}
+Control & 10.2 & 1.4 & 30
+\end{verbatim}
+}
+Replace it with:
+{\small
+\begin{verbatim}
+Control & 11.6 & 1.8 & 32
+\end{verbatim}
+}
+\LrssnSection{Check the finished edition}
+The revised control group contains 32 observations. Verify the mean and SD against that group and update every interpretation of the old values. Rebuild until references resolve and inspect the PDF properties.
+
+\clearpage
+\pdfbookmark[1]{Short paper without a title}{short-paper-no-title}
+\LrssnMasthead{Operator handover}{Template walkthrough}
+\LrssnSection{Short paper without a title}
+{\small\ttfamily short-paper-no-title.tex\par}
+
+Use this short note when the reader should encounter the first sentence immediately. Begin after the document environment opens and put the most important claim in the first paragraph.
+
+\LrssnSection{Where to make the changes}
+\textbf{Body.} Replace the three bold lead-ins and the prose after each. Keep the textcolor wrappers to retain the theme hierarchy. Remove an entire lead-in and its paragraph if the note needs fewer points.
+
+\textbf{Equation and spacing.} Replace the contents of the display-math delimiters with the relevant expression, or remove the whole display. Use the geometry settings for margins and parskip for the space between paragraphs.
+
+\LrssnSection{Worked edit}
+Find this exact text in the source:
+{\small
+\begin{verbatim}
+First point.
+\end{verbatim}
+}
+Replace it with:
+{\small
+\begin{verbatim}
+Sampling window.
+\end{verbatim}
+}
+\LrssnSection{Check the finished edition}
+After changing the first lead-in, supply the dates or duration that support it. Inspect the first page for leftover sample maths and a heading stranded at the foot of the page.
+
+\clearpage
+\pdfbookmark[1]{Titled short paper}{short-paper-titled}
+\LrssnMasthead{Operator handover}{Template walkthrough}
+\LrssnSection{Titled short paper}
+{\small\ttfamily short-paper-titled.tex\par}
+
+Use this article for a short argument that still needs a title block and abstract. Edit the title, author and date declarations first; \texttt{\string\maketitle} prints them using the theme.
+
+\LrssnSection{Where to make the changes}
+\textbf{Opening.} Put the actual purpose, method and principal result in the abstract environment. Use a fixed date in place of today when the publication date should survive later rebuilds.
+
+\textbf{Argument.} Rename the section and subsection commands in the body. Replace the equation environment with your result, or remove it as a unit. Finish the conclusion with the finding that answers the opening question.
+
+\LrssnSection{Worked edit}
+Find this exact text in the source:
+{\small
+\begin{verbatim}
+\title{Short Paper Title}
+\end{verbatim}
+}
+Replace it with:
+{\small
+\begin{verbatim}
+\title{A Survey of the East Quay}
+\end{verbatim}
+}
+\LrssnSection{Check the finished edition}
+Check the new survey title against the abstract and conclusion. Avoid editing the \texttt{\string\maketitle} definition to change the title text; the declaration supplies that value.
+
+\clearpage
+\pdfbookmark[1]{Studio bulletin}{studio-bulletin}
+\LrssnMasthead{Operator handover}{Template walkthrough}
+\LrssnSection{Studio bulletin}
+{\small\ttfamily studio-bulletin.tex\par}
+
+Use this bulletin for a public event with one place, one time window and a running order. Set the season, headline and invitation, then replace the venue panel and booking details.
+
+\LrssnSection{Where to make the changes}
+\textbf{Venue panel.} The headline date, venue address and time panel are separate pieces of text. Update each occurrence. The minipage width already accounts for the padding around the coloured panel.
+
+\textbf{Programme and booking.} Each \texttt{\string\LrssnEntry} pairs a time and session. Duplicate a row for an additional event. Edit the capacity, email target, displayed address and deadline under Reserve a place. Check the footer month.
+
+\LrssnSection{Worked edit}
+Find this exact text in the source:
+{\small
+\begin{verbatim}
+Thursday 22 October, 18:00--20:00
+\end{verbatim}
+}
+Replace it with:
+{\small
+\begin{verbatim}
+Thursday 22 October, 17:30--19:30
+\end{verbatim}
+}
+\LrssnSection{Check the finished edition}
+An earlier opening changes the first programme row. Ensure the final session finishes within the new window and that visitors receive the same time in the invitation and venue panel.
+
+\clearpage
+\pdfbookmark[1]{Studio letter}{studio-letter}
+\LrssnMasthead{Operator handover}{Template walkthrough}
+\LrssnSection{Studio letter}
+{\small\ttfamily studio-letter.tex\par}
+
+Use this letter when one recipient needs to respond to a specific request. Set studio, sender and replyto at the top. The signature and linked footer reuse those fields.
+
+\LrssnSection{Where to make the changes}
+\textbf{Recipient and subject.} Replace the address block, date, salutation and the two arguments of \texttt{\string\LrssnHeadline}. Keep the address line breaks within the block. The date is literal text and must be changed for each issue.
+
+\textbf{Body and close.} Identify the enclosure, what the recipient should examine and the reply deadline. Match the signatory's role to the request. Change fixed dates in the body as well as the date above the address.
+
+\LrssnSection{Worked edit}
+Find this exact text in the source:
+{\small
+\begin{verbatim}
+\newcommand{\replyto}{studio@example.org}
+\end{verbatim}
+}
+Replace it with:
+{\small
+\begin{verbatim}
+\newcommand{\replyto}{proofs@example.org}
+\end{verbatim}
+}
+\LrssnSection{Check the finished edition}
+The new replyto value supplies the visible footer address and its mailto target. Test the link in the exported PDF, then check the named enclosure and response date before sending.
+\end{document}

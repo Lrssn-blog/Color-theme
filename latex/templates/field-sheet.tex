@@ -1,0 +1,48 @@
+\documentclass[10pt,a5paper]{article}
+\usepackage[margin=13mm]{geometry}
+\usepackage[shore]{../lrssntheme}
+\usepackage{tikz}
+\input{../components/folio.tex}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+
+\begin{document}
+\LrssnMasthead{FIELD NOTES / ESTUARY}{SHEET 01}
+\LrssnHeadline{At the tide line}{A pocket record for one visit to the hide.}
+
+% A panorama of reed stems and a wader in the shallows.
+\begin{tikzpicture}[x=.0099\linewidth,y=1mm]
+  \fill[LrssnSecondarySoft] (0,0) rectangle (100,33);
+  \fill[LrssnPrimary] (77,23) circle[radius=5mm];
+  \fill[LrssnSurface] (0,9) .. controls (29,19) and (61,6) .. (100,13)
+    -- (100,0) -- (0,0) -- cycle;
+  \foreach \x/\h in {3/12,5/22,7/16,10/20,14/13,17/18}{
+    \draw[LrssnSecondaryText] (\x,3) .. controls (\x,9) .. (\x-2,\h);
+    \draw[LrssnSecondaryText,line width=1.5pt,line cap=round]
+      (\x-2,\h) -- (\x-2.4,\h+3);
+  }
+  \draw[LrssnMuted] (57,4)--(65,4) (61,2)--(70,2) (73,6)--(79,6);
+  \draw[LrssnText,line width=.7pt] (62,12)--(62,5) (64,12)--(66,5);
+  \fill[LrssnText] (55,16) .. controls (60,15) and (63,18) .. (66,18)
+    .. controls (66,23) and (70,23) .. (70,20) -- (76,19) -- (69,19)
+    .. controls (68,12) and (62,8) .. (55,16);
+\end{tikzpicture}\par\medskip
+
+\LrssnBand{01}{Conditions}
+\LrssnEntry{Site}{North hide, outer channel}
+\LrssnEntry{Visit}{Date \hrulefill\quad Time \hrulefill}
+\LrssnEntry{Tide}{Rising / falling \hfill Wind \hrulefill}
+
+\medskip
+\LrssnBand{02}{Silhouette study}
+{\small\sffamily Sketch the bill, leg length and posture before opening the guide.\par}
+\smallskip
+\begin{tikzpicture}[x=.0099\linewidth,y=1mm]
+  \draw[LrssnRule] (0,0) rectangle (100,40);
+  \foreach \x in {5,10,...,95}
+    \foreach \y in {5,10,...,35}
+      \fill[LrssnRule] (\x,\y) circle[radius=.3mm];
+\end{tikzpicture}\par\smallskip
+\LrssnEntry{Species}{\strut\hrulefill}
+\LrssnEntry{Behaviour}{\strut\hrulefill}
+\end{document}

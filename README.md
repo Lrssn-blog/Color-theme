@@ -23,6 +23,7 @@ To see both themes side by side, open [`preview/index.html`](./preview/index.htm
 | Alacritty, Ghostty, kitty, Windows Terminal and iTerm2 | [`terminal/`](./terminal) | [Terminals](#terminals) |
 | Omarchy | [`omarchy/`](./omarchy) | [Omarchy](#omarchy) |
 | Homarr | [`homarr/lrssn.css`](./homarr/lrssn.css) | [Homarr](#homarr) |
+| T3 Code | [`t3code/lrssn.json`](./t3code/lrssn.json) | [T3 Code](#t3-code) |
 | The Lrssn website | [`website/_theme.scss`](./website/_theme.scss) | [The website](#the-website) |
 | LaTeX | [`latex/lrssntheme.sty`](./latex/lrssntheme.sty) | [LaTeX](#latex) |
 
@@ -115,6 +116,18 @@ Homarr chooses the text colour on buttons from these settings, and with `#fc6600
 The file sets the CSS variables of Mantine, the component library that Homarr is built on, so it themes the board, the widgets, the menus and the forms.
 It was written against Homarr 2.8.
 
+### T3 Code
+
+Copy [`t3code/lrssn.json`](./t3code/lrssn.json) into the T3 Code themes folder, and choose **Lrssn** in the appearance settings:
+
+```bash
+cp t3code/lrssn.json ~/.t3/userdata/themes/
+```
+
+T3 Code shows Hearth in its dark appearance and Shore in its light one.
+The file sets T3 Code's colour roles, and a little CSS for the selection and the scrollbars.
+It was written against T3 Code 0.1.2.
+
 ### The website
 
 [`website/_theme.scss`](./website/_theme.scss) holds the two maps of the Lrssn website's stylesheet: Shore as `$theme-light` and Hearth as `$theme-dark`.
@@ -160,6 +173,27 @@ The `latex/templates/` directory contains ready-to-use LuaLaTeX templates:
 - `short-paper-titled.tex` for short papers with a title
 - `short-paper-no-title.tex` for short papers without a title
 - `scientific-paper.tex` for scientific papers
+- [Field sheet](./latex/templates/field-sheet.tex) for an A5 birdwatching log with a dotted sketch area
+- [Listening sleeve](./latex/templates/listening-sleeve.tex) for an A5 mixtape programme with record artwork and a track list for each side
+
+For applications and studio correspondence, start with one of these A4 templates:
+
+- [Chronological CV](./latex/templates/cv-chronological.tex) puts employment history first in a single column.
+- [Portfolio CV](./latex/templates/cv-portfolio.tex) pairs project credits with short case notes.
+- [Studio letter](./latex/templates/studio-letter.tex) includes letterhead, recipient details, a signature and a reply address.
+- [Studio bulletin](./latex/templates/studio-bulletin.tex) includes an event panel, a timed programme and a booking invitation.
+
+For individual business cards or ten-card A4 sheets, see [Printing business cards](./latex/templates/corporate/README.md#printing-business-cards).
+
+For brand, client, production and business documents, browse the [corporate template catalogue](./latex/templates/corporate/README.md).
+It includes two editions of each document with compilation instructions for the nested directories.
+
+Replace the sample names, contact details and copy before sending.
+Switch the theme option between `shore` and `hearth` for a light or dark edition.
+
+The CVs, studio documents, field sheet and listening sleeve share [folio components](./latex/components/folio.tex).
+To reuse them in another template in the same directory, add `\input{../components/folio.tex}` after loading the theme.
+Use `\LrssnMasthead{series}{issue}` for a running head, `\LrssnHeadline{title}{description}` for the title block, `\LrssnBand{marker}{heading}` for a section and `\LrssnEntry{cue}{body}` for a ruled row.
 
 The templates load the package by its path, and the package loads the fonts from `latex/fonts/`, beside it.
 You need TeX Live's `texlive-luatex`, `texlive-latexextra`, `texlive-pictures`, `texlive-binextra` and `texlive-fontsrecommended`, or their equivalents.
@@ -170,6 +204,8 @@ cd latex/templates
 latexmk -lualatex presentation.tex
 ```
 
+The [editing guides](./latex/guides/README.md) explain the parameters for each group with worked changes from the templates.
+
 ## Layout
 
 - `palette/`: the two palettes, which are the source of every colour.
@@ -177,7 +213,7 @@ latexmk -lualatex presentation.tex
 - `scripts/build.py`: generates the files, and checks the contrast.
 - `scripts/render-art.sh`: renders the wallpapers in `art/` and the previews to PNG.
 - `Theme.md`: the colour guide, whose tables are generated.
-- `vscode/`, `colors/`, `lua/`, `terminal/`, `omarchy/`, `homarr/`, `website/` and `latex/`: the themes.
+- `vscode/`, `colors/`, `lua/`, `terminal/`, `omarchy/`, `homarr/`, `t3code/`, `website/` and `latex/`: the themes.
 - `art/`: the wallpapers, drawn on a canvas in the palette's colours.
 - `preview/`: a page that shows both themes.
 

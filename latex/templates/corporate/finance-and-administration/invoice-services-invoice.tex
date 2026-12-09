@@ -1,0 +1,25 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=24mm]{geometry}
+\usepackage[shore]{../../../lrssntheme}
+\input{../../../components/corporate.tex}
+\begin{document}
+\LrssnMasthead{Lrssn / Invoice}{Services invoice}
+\LrssnHeadline{Editorial services invoice}{Invoice / INV-026}
+
+\LrssnSection{Billing details}
+\LrssnEntry{Supplier}{[Registered name, address and tax reference]}
+\LrssnEntry{Bill to}{[Client entity, address and purchase order]}
+\LrssnEntry{Dates}{Issued [date]; due [date].}
+
+\LrssnSection{Charges in SEK}
+\begin{LrssnTable}{Description}{Quantity at rate}{Amount}
+Page composition & 10 hours at 600 & 6,000 \\
+Proof review & 2 hours at 500 & 1,000 \\
+Subtotal &  & 7,000 \\
+Tax (example 25 percent) &  & 1,750 \\
+Balance due &  & 8,750 \\
+\end{LrssnTable}
+
+\LrssnSection{Payment}
+Insert verified payment details and quote INV-026 with the transfer.
+\end{document}
