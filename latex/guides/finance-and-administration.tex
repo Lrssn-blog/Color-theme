@@ -1,0 +1,257 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=24mm]{geometry}
+\usepackage[hearth]{../lrssntheme}
+\input{../components/corporate.tex}
+\usepackage[bookmarksnumbered=false,hidelinks]{hyperref}
+\begin{document}
+\raggedright
+\LrssnMasthead{Lrssn / Handover guide}{Operator handover}
+\LrssnHeadline{Finance and administration}{Editing guide}
+\texttt{latex/templates/corporate/finance-and-administration}
+\input{corporate-editing.inc.tex}
+Use the PDF bookmarks to open a walkthrough by template name.
+
+\clearpage
+\pdfbookmark[1]{Budget summary / Forecast budget}{budget-summary-forecast-budget}
+\LrssnMasthead{Operator handover}{Template walkthrough}
+\LrssnSection{Budget summary / Forecast budget}
+{\small\ttfamily budget-summary-forecast-budget.tex\par}
+
+Set the unit basis before editing the amount. Use the same currency and tax basis across each category. Explain forecast assumptions and contingency below the table.
+
+\LrssnSection{Where to make the changes}
+\textbf{Planned spend in SEK.} Edit each row in column order: Category, Basis, Budget. Add a row by copying all three cells and its line ending.
+
+\textbf{Assumptions.} State the run size, number of events, quote date and tax basis behind the estimate.
+
+\LrssnSection{Worked edit}
+Find this exact text in the Planned spend in SEK section:
+{\small
+\begin{verbatim}
+500 copies at 18
+\end{verbatim}
+}
+Replace it with:
+{\small
+\begin{verbatim}
+600 copies at 18
+\end{verbatim}
+}
+\LrssnSection{Check the finished edition}
+At 600 copies the printing line becomes 10,800. With design at 12,000 and launch at 3,000, change the total from 24,000 to 25,800.
+
+\clearpage
+\pdfbookmark[1]{Budget summary / Variance report}{budget-summary-variance-report}
+\LrssnMasthead{Operator handover}{Template walkthrough}
+\LrssnSection{Budget summary / Variance report}
+{\small\ttfamily budget-summary-variance-report.tex\par}
+
+Use approved figures for the budget column and posted figures for actuals. Sum both columns independently. State the reason for the largest movement and who owns the next estimate.
+
+\LrssnSection{Where to make the changes}
+\textbf{Results in SEK.} Edit each row in column order: Category, Budget, Actual. Add a row by copying all three cells and its line ending.
+
+\textbf{Explanation.} Quantify the material differences and give the reason for each, using the same sign convention as the table.
+
+\textbf{Action.} Name the person who will change the next estimate, the evidence they need and the review date.
+
+\LrssnSection{Worked edit}
+Find this exact text in the Results in SEK section:
+{\small
+\begin{verbatim}
+Printing & 9,000 & 9,600
+\end{verbatim}
+}
+Replace it with:
+{\small
+\begin{verbatim}
+Printing & 9,000 & 10,200
+\end{verbatim}
+}
+\LrssnSection{Check the finished edition}
+With other rows unchanged the actual total becomes 24,300. Describe printing as 1,200 over budget and the project as 300 over budget. Revise both sentences in Explanation.
+
+\clearpage
+\pdfbookmark[1]{Expense claim / Project purchases}{expense-claim-project-purchases}
+\LrssnMasthead{Operator handover}{Template walkthrough}
+\LrssnSection{Expense claim / Project purchases}
+{\small\ttfamily expense-claim-project-purchases.tex\par}
+
+Match each purchase to a dated receipt and enter the cost centre and claimant. Distinguish the amount paid personally from the advance already received.
+
+\LrssnSection{Where to make the changes}
+\textbf{Claim header.} Supply the claimant, transaction date, project identifier and cost centre.
+
+\textbf{Reconciliation in SEK.} Edit each row in column order: Receipt, Item, Amount. Add a row by copying all three cells and its line ending.
+
+\textbf{Confirmation.} Identify the receipts to attach and the person who approved this purchase.
+
+\LrssnSection{Worked edit}
+Find this exact text in the Reconciliation in SEK section:
+{\small
+\begin{verbatim}
+Proofing paper & 360
+\end{verbatim}
+}
+Replace it with:
+{\small
+\begin{verbatim}
+Proofing paper & 400
+\end{verbatim}
+}
+\LrssnSection{Check the finished edition}
+With clips at 90, total paid is 490. Deduct the 100 advance once and enter 390 as the reimbursement due.
+
+\clearpage
+\pdfbookmark[1]{Expense claim / Travel claim}{expense-claim-travel-claim}
+\LrssnMasthead{Operator handover}{Template walkthrough}
+\LrssnSection{Expense claim / Travel claim}
+{\small\ttfamily expense-claim-travel-claim.tex\par}
+
+Name the traveller, purpose, dates and project. Enter one receipt identifier and amount per journey leg. State any advance and who approved the travel.
+
+\LrssnSection{Where to make the changes}
+\textbf{Claim details.} Edit the values beside these labels: Claimant, Purpose, Date and project.
+
+\textbf{Expenses in SEK.} Edit each row in column order: Receipt, Description, Amount. Add a row by copying all three cells and its line ending.
+
+\textbf{Approval.} Identify the authoriser, date and supporting records needed to approve this transaction.
+
+\LrssnSection{Worked edit}
+Find this exact text in the Expenses in SEK section:
+{\small
+\begin{verbatim}
+Return rail fare & 420
+\end{verbatim}
+}
+Replace it with:
+{\small
+\begin{verbatim}
+Return rail fare & 460
+\end{verbatim}
+}
+\LrssnSection{Check the finished edition}
+With the bus fare still 60, total claimed becomes 520. Check that the return ticket covers both rail legs so the return leg is not claimed twice.
+
+\clearpage
+\pdfbookmark[1]{Invoice / Milestone invoice}{invoice-milestone-invoice}
+\LrssnMasthead{Operator handover}{Template walkthrough}
+\LrssnSection{Invoice / Milestone invoice}
+{\small\ttfamily invoice-milestone-invoice.tex\par}
+
+Identify the signed milestone, billing parties and issue and due dates. Calculate the instalment from the agreed contract value and charge only the applicable tax on this stage.
+
+\LrssnSection{Where to make the changes}
+\textbf{Parties and references.} Edit the values beside these labels: From and to, Agreement, Issued and due.
+
+\textbf{Current instalment in SEK.} Edit each row in column order: Contract milestone, Calculation, Amount. Add a row by copying all three cells and its line ending.
+
+\textbf{Remittance.} Supply verified payment details, invoice reference and remaining contract value.
+
+\LrssnSection{Worked edit}
+Find this exact text in the Current instalment in SEK section:
+{\small
+\begin{verbatim}
+40 percent of 20,000
+\end{verbatim}
+}
+Replace it with:
+{\small
+\begin{verbatim}
+50 percent of 20,000
+\end{verbatim}
+}
+\LrssnSection{Check the finished edition}
+At the sample rate of 25 percent, enter 10,000 before tax, 2,500 tax and 12,500 payable. Update the remaining pre-tax contract value to 10,000 assuming this is the first instalment.
+
+\clearpage
+\pdfbookmark[1]{Invoice / Services invoice}{invoice-services-invoice}
+\LrssnMasthead{Operator handover}{Template walkthrough}
+\LrssnSection{Invoice / Services invoice}
+{\small\ttfamily invoice-services-invoice.tex\par}
+
+Set supplier and client details and an invoice ID that matches the transfer reference. Multiply each quantity by its rate. Enter subtotal, applicable tax and balance explicitly in the table.
+
+\LrssnSection{Where to make the changes}
+\textbf{Billing details.} Edit the values beside these labels: Supplier, Bill to, Dates.
+
+\textbf{Charges in SEK.} Edit each row in column order: Description, Quantity at rate, Amount. Add a row by copying all three cells and its line ending.
+
+\textbf{Payment.} Enter the verified payment route and the reference the customer should quote.
+
+\LrssnSection{Worked edit}
+Find this exact text in the Charges in SEK section:
+{\small
+\begin{verbatim}
+10 hours at 600
+\end{verbatim}
+}
+Replace it with:
+{\small
+\begin{verbatim}
+12 hours at 600
+\end{verbatim}
+}
+\LrssnSection{Check the finished edition}
+At the example rates, composition becomes 7,200. With proof review at 1,000, subtotal is 8,200, tax at 25 percent is 2,050 and the balance is 10,250.
+
+\clearpage
+\pdfbookmark[1]{Purchase order / Goods order}{purchase-order-goods-order}
+\LrssnMasthead{Operator handover}{Template walkthrough}
+\LrssnSection{Purchase order / Goods order}
+{\small\ttfamily purchase-order-goods-order.tex\par}
+
+Set buyer, supplier, receiving address and required date. Use a distinct row for each order code, quantity and agreed price. Record whether tax and carriage are included.
+
+\LrssnSection{Where to make the changes}
+\textbf{Order details.} Edit the values beside these labels: Buyer and supplier, Ship to, Required date.
+
+\textbf{Goods in SEK.} Edit each row in column order: Description, Quantity at rate, Amount excl. tax. Add a row by copying all three cells and its line ending.
+
+\textbf{Approval.} Identify the authoriser, date and supporting records needed to approve this transaction.
+
+\LrssnSection{Worked edit}
+Find this exact text in the Goods in SEK section:
+{\small
+\begin{verbatim}
+100 at 40
+\end{verbatim}
+}
+Replace it with:
+{\small
+\begin{verbatim}
+120 at 40
+\end{verbatim}
+}
+\LrssnSection{Check the finished edition}
+The pocket guides now cost 4,800. With the desk guides at 1,600 the total excluding tax is 6,400. Confirm that the acknowledgement quotes the correct PO number.
+
+\clearpage
+\pdfbookmark[1]{Purchase order / Service order}{purchase-order-service-order}
+\LrssnMasthead{Operator handover}{Template walkthrough}
+\LrssnSection{Purchase order / Service order}
+{\small\ttfamily purchase-order-service-order.tex\par}
+
+Specify what the supplier must return and who can accept it. Translate the approved time allocation into a spending ceiling. Set the delivery date and billing reference.
+
+\LrssnSection{Where to make the changes}
+\textbf{Authorisation.} Edit the values beside these labels: Buyer, Supplier, Scope.
+
+\textbf{Order terms.} Edit the values beside these labels: Ceiling, Delivery, Acceptance.
+
+\LrssnSection{Worked edit}
+Find this exact text in the Order terms section:
+{\small
+\begin{verbatim}
+Eight hours at SEK 600
+\end{verbatim}
+}
+Replace it with:
+{\small
+\begin{verbatim}
+Ten hours at SEK 600
+\end{verbatim}
+}
+\LrssnSection{Check the finished edition}
+At ten hours, revise the ceiling in the same row to SEK 6,000 before tax. Align the purchase authorisation with the editor's approved scope.
+\end{document}

@@ -1,0 +1,23 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=24mm]{geometry}
+\usepackage[shore]{../../../lrssntheme}
+\input{../../../components/corporate.tex}
+\begin{document}
+\LrssnMasthead{Lrssn / Purchase order}{Goods order}
+\LrssnHeadline{Order for pocket guides}{Purchase order / PO-118}
+
+\LrssnSection{Order details}
+\LrssnEntry{Buyer and supplier}{[Entities, addresses and named contacts]}
+\LrssnEntry{Ship to}{North Quay receiving desk, [delivery address]}
+\LrssnEntry{Required date}{[Date and receiving hours]}
+
+\LrssnSection{Goods in SEK}
+\begin{LrssnTable}{Description}{Quantity at rate}{Amount excl. tax}
+Pocket guide HG-01 & 100 at 40 & 4,000 \\
+Desk guide HG-02 & 20 at 80 & 1,600 \\
+Total &  & 5,600 \\
+\end{LrssnTable}
+
+\LrssnSection{Approval}
+Confirm tax and carriage on acknowledgement. Record the authorised buyer and approval date.
+\end{document}

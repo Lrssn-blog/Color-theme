@@ -1,0 +1,23 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=24mm]{geometry}
+\usepackage[hearth]{../../../lrssntheme}
+\input{../../../components/corporate.tex}
+\begin{document}
+\LrssnMasthead{Lrssn / Invoice}{Milestone invoice}
+\LrssnHeadline{Map design instalment}{Invoice / INV-027}
+
+\LrssnSection{Parties and references}
+\LrssnEntry{From and to}{[Supplier and customer names, addresses and tax references]}
+\LrssnEntry{Agreement}{[Contract reference and accepted milestone]}
+\LrssnEntry{Issued and due}{[Issue date] / [payment due date]}
+
+\LrssnSection{Current instalment in SEK}
+\begin{LrssnTable}{Contract milestone}{Calculation}{Amount}
+Approved design stage & 40 percent of 20,000 & 8,000 \\
+Tax (example 25 percent) & On current stage & 2,000 \\
+Total payable &  & 10,000 \\
+\end{LrssnTable}
+
+\LrssnSection{Remittance}
+Add verified bank details and the invoice reference. The remaining contract value before tax is SEK 12,000.
+\end{document}

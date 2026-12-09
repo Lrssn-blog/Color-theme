@@ -1,0 +1,48 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=22mm]{geometry}
+\usepackage[hearth]{../lrssntheme}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,urlcolor=LrssnSecondaryText}
+\input{../components/folio.tex}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+
+% Each project pairs a narrow caption with a wider case note.
+\newcommand{\project}[4]{%
+  \par\medskip{\color{LrssnRule}\hrule}\medskip
+  \noindent\begin{minipage}[t]{.25\linewidth}
+    \raggedright\ttfamily\small\color{LrssnSecondaryText}#1\par #2
+  \end{minipage}\hfill
+  \begin{minipage}[t]{.70\linewidth}
+    \raggedright{\displayfont\Large\bfseries #3\par}\smallskip #4
+  \end{minipage}\par\medskip
+}
+
+\begin{document}
+\LrssnMasthead{PORTFOLIO CV}{EDITORIAL DESIGN}
+\LrssnHeadline{Robin Vik}{Independent book designer and illustrator, Gothenburg}
+\href{https://example.org/robin}{example.org/robin}\quad
+\href{mailto:robin@example.org}{robin@example.org}
+
+\bigskip
+I turn field recordings, oral histories and small archives into printed
+editions. I take projects from the first dummy through to the press check.
+
+\section*{Selected commissions}
+\project{2025}{Book design}{The Borrowed Garden}{
+  Designed a field guide around gardeners' handwritten planting records.
+  A two-colour index lets readers follow a single plot across four seasons.}
+
+\project{2024}{Art direction}{After the Whistle}{
+  Paired twelve dockworkers' oral histories with a fold-out map of the harbour.
+  Worked with the printer to keep pencil annotations legible on uncoated stock.}
+
+\project{2023}{Illustration}{A Cabinet of Seeds}{
+  Drew thirty seed portraits from life for a travelling exhibition.
+  The same drawings appear at specimen scale in the take-home catalogue.}
+
+\section*{Practice}
+\LrssnEntry{Experience}{Independent practice since 2021. Previously junior designer at Reed Editions, 2018--2021.}
+\LrssnEntry{Education}{BA in Visual Communication, Example College of Art, 2018.}
+\LrssnEntry{Tools}{Bookbinding, relief printing, typesetting and pre-press.}
+\end{document}

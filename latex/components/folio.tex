@@ -1,0 +1,32 @@
+% Load lrssntheme before this file. Components fit the current line width.
+% A running head with a short label at each end.
+\newcommand{\LrssnMasthead}[2]{%
+  \par\noindent{\small\ttfamily\color{LrssnMuted}#1\hfill #2\par}%
+  \nointerlineskip\vspace{2pt}%
+  {\color{LrssnPrimary}\hrule height 1.4pt}\medskip
+}
+
+% A display title and a one-line description.
+\newcommand{\LrssnHeadline}[2]{%
+  \par{\raggedright\displayfont\bfseries\Huge\color{LrssnText}#1\par}%
+  \smallskip{\sffamily\color{LrssnMuted}#2\par}\medskip
+}
+
+% A section marker, suitable for a side, station or chapter.
+\newcommand{\LrssnBand}[2]{%
+  \par\noindent{\sffamily\bfseries
+    \colorbox{LrssnPrimary}{\color{LrssnOnPrimary}\strut #1}%
+    \enspace\textcolor{LrssnText}{#2}\par}\smallskip
+}
+
+% A ruled entry with a short fixed-width cue and a wrapping body.
+\newcommand{\LrssnEntry}[2]{%
+  \par\noindent
+  \begin{minipage}[t]{.19\linewidth}\raggedright\small\ttfamily
+    \color{LrssnSecondaryText}\strut #1%
+  \end{minipage}\hfill
+  \begin{minipage}[t]{.78\linewidth}\raggedright\sffamily
+    \color{LrssnText}\strut #2%
+  \end{minipage}\par\smallskip
+  {\color{LrssnRule}\hrule}\smallskip
+}

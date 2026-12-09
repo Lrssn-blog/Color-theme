@@ -1,0 +1,19 @@
+% Shared layout for the A4 corporate templates. Load lrssntheme first.
+\input{\CurrentFilePath/folio.tex}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{.45\baselineskip}
+\raggedbottom
+
+\newcommand{\LrssnSection}[1]{%
+  \section*{\sffamily\large\color{LrssnSecondaryText}#1}%
+}
+
+% Three wrapping columns with room for a long description in the middle.
+\newenvironment{LrssnTable}[3]{%
+  \par\begingroup\sffamily\small
+  \renewcommand{\arraystretch}{1.45}%
+  \noindent\begin{tabular}{@{}p{.30\linewidth}p{.34\linewidth}p{\dimexpr.36\linewidth-4\tabcolsep\relax}@{}}
+  \textbf{#1} & \textbf{#2} & \textbf{#3} \\ \hline
+}{%
+  \end{tabular}\par\endgroup
+}

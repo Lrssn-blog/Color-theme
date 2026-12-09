@@ -1,0 +1,47 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=24mm]{geometry}
+\usepackage[shore]{../lrssntheme}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,urlcolor=LrssnSecondaryText}
+\input{../components/folio.tex}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+
+% Each role flows with the page; duplicate a block to extend the history.
+\newcommand{\cvrole}[3]{%
+  \medskip{\small\ttfamily\color{LrssnSecondaryText}#1\par}\nopagebreak
+  {\large\sffamily\bfseries #2\par}\nopagebreak
+  {\itshape #3\par}\smallskip\nopagebreak
+}
+
+\begin{document}
+\LrssnMasthead{CURRICULUM VITAE}{SERVICE DESIGN}
+\LrssnHeadline{Alma Lind}{Senior service designer based in Malmö, Sweden}
+\href{mailto:alma@example.org}{alma@example.org}\quad
+\href{https://example.org/alma}{example.org/alma}
+
+\bigskip
+I design public services with the people who use them.
+My recent work has focused on making council letters easier to act on
+and helping frontline teams test changes before rollout.
+
+\section*{Experience}
+\cvrole{2022--present}{Senior service designer}{South Quay Studio, Malmö}
+Led a redesign of appointment letters across three clinics.
+In a pilot with 40 readers, 36 found the next step unaided, up from 23
+with the original letter.
+
+\cvrole{2019--2022}{Service designer}{Elm Street Cooperative, Lund}
+Mapped the repair reporting process with tenants and caretakers.
+Tested a single reporting form in two buildings and wrote the handover
+guide used by the housing team.
+
+\section*{Education}
+\cvrole{2017--2019}{MA, Interaction Design}{Example School of Design}
+Thesis on how residents navigate changes to local bus routes.
+
+\section*{Skills and languages}
+\LrssnEntry{Research}{Contextual interviews, usability testing, journey mapping}
+\LrssnEntry{Delivery}{Workshop facilitation, prototyping, plain-language editing}
+\LrssnEntry{Languages}{Swedish (native), English (fluent)}
+\end{document}

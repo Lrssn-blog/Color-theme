@@ -1,0 +1,25 @@
+\documentclass{article}
+\usepackage[shore]{../../../lrssntheme}
+\newif\ifCardSheet
+\CardSheetfalse % Change to \CardSheettrue for ten copies on A4.
+\input{../../../components/business-cards.tex}
+
+% Personal card: edit the details here, then compile with LuaLaTeX.
+\newcommand{\CardStudio}{Lrssn}
+\newcommand{\CardName}{Alma Lind}
+\newcommand{\CardRole}{Editorial designer}
+\newcommand{\CardEmail}{alma@example.org}
+\newcommand{\CardWeb}{example.org/alma}
+
+\begin{document}
+\LrssnPrintCards{%
+  \fill[LrssnBackground] (0,0) rectangle (85,55);
+  \fill[LrssnPrimary] (6,45) rectangle (14,46);
+  \node[text=LrssnSecondaryText,font=\sffamily\bfseries] at (16,45.5) {\CardStudio};
+  \node[text=LrssnText,font=\displayfont\bfseries\LARGE] at (6,31) {\CardName};
+  \node[text=LrssnMuted,font=\sffamily] at (6,23) {\CardRole};
+  \draw[LrssnRule] (6,16)--(79,16);
+  \node[text=LrssnText,font=\ttfamily\small] at (6,11) {\CardEmail};
+  \node[text=LrssnSecondaryText,font=\ttfamily\small] at (6,6) {\CardWeb};
+}
+\end{document}

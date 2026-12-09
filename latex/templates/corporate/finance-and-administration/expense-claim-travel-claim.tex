@@ -1,0 +1,23 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=24mm]{geometry}
+\usepackage[shore]{../../../lrssntheme}
+\input{../../../components/corporate.tex}
+\begin{document}
+\LrssnMasthead{Lrssn / Expense claim}{Travel claim}
+\LrssnHeadline{Field visit expenses}{Claim / TR-031}
+
+\LrssnSection{Claim details}
+\LrssnEntry{Claimant}{[Name and team]}
+\LrssnEntry{Purpose}{Visit the print works to approve the folded map.}
+\LrssnEntry{Date and project}{[Travel date] / [project code]}
+
+\LrssnSection{Expenses in SEK}
+\begin{LrssnTable}{Receipt}{Description}{Amount}
+T1 & Return rail fare & 420 \\
+T2 & Local bus & 60 \\
+Total claimed &  & 480 \\
+\end{LrssnTable}
+
+\LrssnSection{Approval}
+Attach receipts, identify any advance and enter claimant and manager approval dates.
+\end{document}

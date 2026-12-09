@@ -1,0 +1,18 @@
+% Common opening page for the nine corporate handover guides.
+Copy the chosen source to \texttt{my-edition.tex} in the directory above so its relative paths still resolve.
+
+\LrssnSection{Editable fields in the A4 templates}
+\LrssnEntry{Page}{Change \texttt{shore} or \texttt{hearth} in the theme package options.
+In A4 documents, edit \texttt{margin=24mm} to change all four margins.}
+\LrssnEntry{Heading}{In \texttt{\string\LrssnMasthead}, the first argument is the series and the second is the edition.
+In \texttt{\string\LrssnHeadline}, the first argument is the title and the second is its subtitle or reference.}
+\LrssnEntry{Content}{Edit prose below the section heading.
+For a ruled entry, change the text in the second pair of braces.
+Copy the whole entry to add another field.}
+\LrssnEntry{Tables}{Each table heading occupies one pair of braces.
+In the body, separate the three cells with two ampersands and end each row with a double backslash.
+Copy an existing row to add an item.}
+\LrssnSection{Build and check}
+In the group directory run \texttt{latexmk -lualatex my-edition.tex}.
+Open \texttt{my-edition.pdf} and check line breaks, page count and every repeated name or reference.
+Use \texttt{\string\&} for a printed ampersand and \texttt{\string\%} for a percentage sign.
